@@ -16,7 +16,7 @@
 4. What is the  main purpose of BI ? Give an example with e-commerce indistries.
 
 
-5. Give two possible BI tools or set of tools that can be used to implement Big data ?
+5. Give two possible BI tools or set of tools that can be used to implement BI on  Big data plateform  ?
 
 What is a datamart ?
 
