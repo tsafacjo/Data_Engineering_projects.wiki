@@ -6,7 +6,7 @@
 1. What are the main big Data architecture ?
 
 
-2. Give two different implementations for each architecture 
+2. Give two different implementations for each architecture , In which case a company has to choose one instead of other ?
 
 
 
