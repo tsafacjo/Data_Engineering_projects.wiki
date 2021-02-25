@@ -3,7 +3,7 @@
 # Big Data Architecture
 
 
-1. What are the main big Data architecture ?
+1. What are the main big Data architectures ?
 
 
 2. Give two different implementations for each architecture , In which case a company has to choose one instead of other ?
