@@ -18,6 +18,9 @@
 
 5. Give two possible BI tools or set of tools that can be used to implement Big data ?
 
+What is a datamart ?
+
+Considering the e-commerce industry can you give the main datamart a company has to set up ?
 
 
 6. What's a delta lake ?
