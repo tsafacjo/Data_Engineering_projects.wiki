@@ -20,13 +20,13 @@
 
 What is a datamart ?
 
-Considering the e-commerce industry can you give the main datamart a company has to set up ?
+Considering the e-commerce industry can you give the main datamarts a company has to set up ?
 
 
 6. What's a delta lake ?
 
 
 
-7. Why should company move on the cloud ? Do you thinkit's really cost effient ? 
+7. Why should company move on the cloud ? Do you thinkit's really cost efficient ? 
 
 
